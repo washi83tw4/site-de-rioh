@@ -1,0 +1,6 @@
+{
+  "name": "AURA Tech - Ecommerce Premium",
+  "description": "Ecommerce de acessórios tecnológicos minimalistas de alto padrão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
